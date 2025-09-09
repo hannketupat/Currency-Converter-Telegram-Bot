@@ -2,9 +2,9 @@ import requests
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
-FIXER_API_KEY = "5973966c2e488815508efeb8743844ad"
+FIXER_API_KEY = "your API"
 
-TELEGRAM_BOT_TOKEN = "7731053204:AAG76AY1f07VcWJVS4NQp0ug8NHv1ooLaeE"
+TELEGRAM_BOT_TOKEN = "your token"
 
 def convert_currency(amount, to_currency):
     url = f"http://data.fixer.io/api/latest?access_key={FIXER_API_KEY}&symbols=IDR,{to_currency}&base=EUR"
